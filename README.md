@@ -6,7 +6,6 @@
 
 - 🌱 I’m currently grinding DSA. Again.
 - 💬 Ask me about Backend Systems, DSA or Machine Learning.
-- ⚡ Fun fact: I remember all my dreams.
 <!--- 📫 How to reach me: [Your Email/LinkedIn/Twitter].-->
 
 
